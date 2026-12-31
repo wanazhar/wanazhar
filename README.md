@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="wanazhar" width="100%">
+<img src="assets/banner.png" alt="wanazhar" width="100%">
 
 `Welcome welcome~`
 
