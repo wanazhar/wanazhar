@@ -4,7 +4,7 @@
 
 `Welcome welcome~`
 
-<img src="assets/chibi.svg" width="210" alt="chibi cat girl">
+<img src="assets/mascot.png" width="520" alt="Pink-haired anime developer mascot with a laptop">
 
 (｡•̀ᴗ-)✧ ✨ 🌸 ✨ (◕‿◕)♡
 
